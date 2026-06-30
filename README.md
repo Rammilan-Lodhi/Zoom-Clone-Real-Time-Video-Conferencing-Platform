@@ -4,6 +4,12 @@ A complete, production-ready Zoom clone built with **React 18**, **Node.js/Expre
 
 ---
 
+## 🌐 Live Links
+
+- **Frontend:** https://zoom-clone-real-time-video-conferen-weld.vercel.app
+- **Backend:** https://zoom-clone-real-time-video-conferencing.onrender.com
+- **API Health:** https://zoom-clone-real-time-video-conferencing.onrender.com/api/health
+
 ## Features
 
 - ✅ **Authentication** – Register, Login, Logout, Forgot/Reset Password (JWT + Nodemailer)
